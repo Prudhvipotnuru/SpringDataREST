@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: springdatarest
+  jpa:
+    show-sql: true
+  datasource:
+    url: jdbc:h2:mem:products
+    username: rolex
+    password: rolex
+    driver-class-name: org.h2.Driver
